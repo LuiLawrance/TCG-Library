@@ -1,0 +1,40 @@
+/* Shared styles for every page. Use these variables instead of
+   writing colors directly, so a change here applies everywhere. */
+:root {
+    --color-background: #f6f7f9;
+    --color-surface: #ffffff;
+    --color-text: #1d2430;
+    --color-border: #d9dee6;
+    --color-accent: #2457c5;
+
+    --font-body: system-ui, sans-serif;
+    --page-width: 60rem;
+}
+
+body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--color-accent);
+}
+
+.container {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.site-header {
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.site-name {
+    font-weight: 700;
+    text-decoration: none;
+}
